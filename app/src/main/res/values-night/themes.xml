@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyBudget" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/theme_screen_bg</item>
+        <item name="colorPrimary">@color/premium_primary</item>
+        <item name="colorSecondary">@color/premium_accent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+
+        <item name="android:dropDownListViewStyle">@style/PremiumPopupMenuListView</item>
+        <item name="actionOverflowMenuStyle">@style/PremiumOverflowMenu</item>
+
+        <item name="popupTheme">@style/PremiumPopupMenu</item>
+    </style>
+
+    <style name="PremiumPopupMenu" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@drawable/menu_background</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+</resources>

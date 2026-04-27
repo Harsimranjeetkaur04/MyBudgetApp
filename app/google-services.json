@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "634817624176",
+    "project_id": "mybudgetadvanced",
+    "storage_bucket": "mybudgetadvanced.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634817624176:android:df142ebaa1b48ca7d65cb5",
+        "android_client_info": {
+          "package_name": "com.example.mybudget"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDw7_uPO655pKEDYo-XM_90prGSzq5iI7E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
